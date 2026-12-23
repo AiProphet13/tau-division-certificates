@@ -1,0 +1,18 @@
+gate 1 states 1 floor 2
+gate 2 states 1 floor 4
+gate 3 states 1 floor 16
+gate 4 states 1 floor 246
+gate 5 states 1 floor 60097
+gate 6 states 1 floor 3611622603
+gate 7 states 0 floor 13043817825332782213
+127 8 True excluded
+gate 1 states 1 floor 1
+gate 2 states 2 floor 1
+gate 3 states 8 floor 2
+gate 4 states 59 floor 4
+gate 5 states 507 floor 16
+gate 6 states 2228 floor 246
+gate 7 states 6626 floor 60097
+gate 8 states 15327 floor 3611622603
+gate 9 states 0 floor 13043817825332782213
+127 10 False excluded
